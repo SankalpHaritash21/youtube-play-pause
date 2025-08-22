@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Auto Pause/Resume</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Auto Pause/Resume</h1>
+      <label class="row">
+        <input type="checkbox" id="enabled" />
+        <span>Enabled</span>
+      </label>
+
+      <label class="row">
+        <input type="checkbox" id="pauseOnWindowBlur" />
+        <span>Pause when Chrome loses focus</span>
+      </label>
+
+      <label class="row">
+        <input type="checkbox" id="pauseOnTabSwitch" />
+        <span>Pause on tab switch</span>
+      </label>
+
+      <p class="hint">
+        Shortcut: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Y</kbd> (<em>Cmd+Shift+Y on Mac</em>)
+      </p>
+
+      <a class="options" href="#" id="openOptions">Open Options</a>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

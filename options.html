@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Auto Pause/Resume – Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Options</h1>
+      <p>Basic settings are also available from the popup.</p>
+
+      <fieldset>
+        <legend>Behavior</legend>
+        <label class="row">
+          <input type="checkbox" id="enabled" />
+          <span>Enable extension</span>
+        </label>
+        <label class="row">
+          <input type="checkbox" id="pauseOnWindowBlur" />
+          <span>Pause when Chrome loses focus</span>
+        </label>
+        <label class="row">
+          <input type="checkbox" id="pauseOnTabSwitch" />
+          <span>Pause on tab switch</span>
+        </label>
+      </fieldset>
+
+      <p class="muted">
+        This respects manual pauses: if you pause a video yourself, it won't auto-resume.
+      </p>
+    </div>
+
+    <script src="options.js"></script>
+  </body>
+</html>
